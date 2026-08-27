@@ -19,42 +19,42 @@ const TEAM: TeamMember[] = [
     role: "CEO / Founder",
     specialty: "Project Management",
     image: "/images/team-allan.jpg",
-    bio: "Allan is the driving force behind Pristine Construction. His journey began with a deep-rooted interest in the construction industry, shaped by family connections. Under his stewardship, the company has flourished — embracing innovative practices and maintaining an unwavering commitment to delivering exceptional results.",
+    bio: "Allan founded Pristine Construction out of a lifelong interest in the trade, shaped early on by family roots in construction. What drives him most is self-performing the work — seeing firsthand what an in-house team is capable of, even with the added challenges that come with it. That commitment has shaped how the company operates: hands-on craftsmanship paired with disciplined project management, and an unwavering commitment to delivering exceptional results.",
   },
   {
     name: "Armando",
-    role: "",
-    specialty: "",
+    role: "Site Superintendent & Project Manager",
+    specialty: "Site Supervision",
     image: "/images/team-armando.jpg",
-    bio: "",
+    bio: "With 30 years in the trade, Armando brings a commercial construction background to every residential project he runs, having built his craft with a self-performing company managing large-scale work. That experience shaped him into a relentless, detail-driven superintendent, capable of managing a heavy load of projects at once without losing sight of the details that matter.",
   },
   {
     name: "Jose",
-    role: "Plaster & Drywall Expert",
-    specialty: "Interior Finishes",
+    role: "Site Foreman",
+    specialty: "Site Leadership",
     image: "/images/team-jose.jpg",
-    bio: "Jose's expertise ensures that every wall and ceiling is finished to the highest standard. His skillful craftsmanship in plastering and drywall has been pivotal in transforming residential spaces into beautiful, functional homes.",
+    bio: "Jose built his craft specializing in plaster and drywall before stepping up to lead his own crew and job site. His hands-on precision carries through everything his team builds, and his eye for detail means nothing gets past him on the way to a finished space.",
   },
   {
     name: "Manuel",
-    role: "Master Plumber",
-    specialty: "Plumbing & Water Systems",
+    role: "Site Foreman",
+    specialty: "Site Leadership",
     image: "/images/team-manuel.jpg",
-    bio: "Manuel brings unparalleled plumbing expertise to every project. From advanced water filtration systems to eco-friendly layouts, his work is characterized by meticulous attention to detail and a focus on sustainability.",
+    bio: "Manuel's background spans plumbing, tile, stone, and finish carpentry — a wide-ranging skill set he now brings to leading his own crew and job site. That range shows in the consistency and quality of every phase his team completes.",
   },
   {
     name: "Victor",
-    role: "Master Electrician",
-    specialty: "Electrical Systems",
+    role: "Site Foreman",
+    specialty: "Site Leadership",
     image: "/images/team-victor.jpg",
-    bio: "Victor specializes in residential electrical projects. From energy-efficient lighting to cutting-edge smart home technology, he ensures every home is both functional and modern. He also takes pride in educating homeowners about sustainable energy.",
+    bio: "Victor's background spans electrical, plumbing, and finish carpentry, giving him a multi-trade foundation he now brings to leading his own crew and job site. That range lets him catch issues early and keep every phase of the job moving smoothly.",
   },
   {
     name: "Zinnia",
-    role: "",
-    specialty: "",
+    role: "Office Admin",
+    specialty: "Office Administration",
     image: "/images/team-zinnia.jpg",
-    bio: "",
+    bio: "Zinnia keeps the office running behind every project. From scheduling meetings to managing paperwork, she supports the team with the organization and follow-through that keeps jobs moving smoothly from start to finish.",
   },
 ];
 
@@ -221,13 +221,13 @@ export default function Team() {
           <div className="h-px w-14 bg-olive/22" />
         </div>
         <h2 className="mt-8 font-serif text-[clamp(1.75rem,3vw,2.75rem)] leading-[1.15] tracking-[-0.02em]">
-          Every Tradesperson Works for Us.
-          <br />
-          <span className="text-olive/70">Directly.</span>
+          Meet the core team
         </h2>
-        <p className="mx-auto mt-5 max-w-xl text-[1rem] leading-relaxed text-forest/55">
-          No subcontractors. No temp crews. Our team brings decades of combined
-          experience and shows up on every project because they&rsquo;re ours.
+        <p className="mx-auto mt-5 max-w-2xl text-[1rem] leading-relaxed text-forest/55">
+          A few faces from our in-house crew — not the full team, and not the
+          only hands on your project. For high-end or specialized work, we also
+          bring in trusted trade partners, managed directly by us with the same
+          accountability.
         </p>
       </div>
 

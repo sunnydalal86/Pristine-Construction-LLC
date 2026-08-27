@@ -7,23 +7,30 @@ import SectionWrapper from "../ui/SectionWrapper";
 const SERVICES = [
   {
     title: "Bathroom Remodels",
-    tagline: "Precision meets daily ritual.",
+    tagline: "Precision meets daily ritual",
     description:
       "Complete tear-out and rebuild — custom tile, plumbing relocation, ventilation, waterproofing, and finish carpentry. Designed for how you actually use the space.",
     image: "/images/bathroom-remodel.jpg",
   },
   {
     title: "Kitchen Remodels",
-    tagline: "Where function meets craftsmanship.",
+    tagline: "Where function meets craftsmanship",
     description:
       "Custom cabinetry, countertop fabrication, electrical upgrades, plumbing rough-in, and integrated lighting. Built for real cooking, real living.",
     image: "/images/kitchen-remodel.jpg",
   },
   {
-    title: "ADUs & Full Remodels",
-    tagline: "From permit to punch list.",
+    title: "New Construction",
+    tagline: "Built from the ground up",
     description:
-      "Design, architecture, engineering, permitting, and construction — managed under one roof. We handle complexity so you don't have to.",
+      "Full-scope new home and ground-up ADU builds — structural work, systems, and finishes handled in-house, with trusted partners for specialty and engineering needs.",
+    image: "/images/new-construction.jpg",
+  },
+  {
+    title: "ADUs & Full Remodels",
+    tagline: "From permit to punch list",
+    description:
+      "Permitting, project coordination, and construction — managed under one roof. Have plans, or need an architect? We connect you with trusted partners in our network.",
     image: "/images/service-adu.jpg",
   },
 ];
@@ -43,15 +50,16 @@ export default function Services() {
           <div className="h-px w-12 bg-olive/25" />
         </div>
         <h2 className="mt-8 font-serif text-[clamp(1.75rem,3vw,2.75rem)] tracking-[-0.02em]">
-          What We Build
+          What we build
         </h2>
-        <p className="mx-auto mt-4 max-w-lg text-[0.95rem] leading-relaxed text-forest/50">
-          Every project is managed end-to-end by our in-house team.
-          No subcontracting. No surprises.
+        <p className="mx-auto mt-4 max-w-2xl text-[0.95rem] leading-relaxed text-forest/50">
+          Every project is managed end-to-end by our in-house team, with specialty
+          trades brought in only for high-end or specialized work. No confusion. No
+          surprises.
         </p>
       </div>
 
-      <div className="mt-16 grid gap-8 md:grid-cols-3 lg:mt-20 lg:gap-10">
+      <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4 lg:gap-6">
         {SERVICES.map((service, i) => (
           <motion.article
             key={service.title}
@@ -67,7 +75,7 @@ export default function Services() {
                 alt={service.title}
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                sizes="(max-width: 768px) 100vw, 33vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
             </div>

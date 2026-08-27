@@ -10,7 +10,8 @@ const FORM_NAME = "project-inquiry";
 const SERVICE_OPTIONS = [
   "Bathroom Remodel",
   "Kitchen Remodel",
-  "ADU / New Construction",
+  "New Construction",
+  "ADU / Full Remodel",
   "Whole-Home Remodel",
   "General Remodeling",
   "Other / Not Sure Yet",

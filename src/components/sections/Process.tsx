@@ -12,19 +12,19 @@ const STEPS = [
   },
   {
     number: "02",
-    title: "Planning & Design",
+    title: "Pre-construction planning",
     description:
-      "Align materials, timelines, scope, and execution strategy.",
+      "Align materials, timelines, scope, and execution strategy. Already have an architect? We build from their plans. Need one? We can connect you with a trusted partner in our network.",
   },
   {
     number: "03",
-    title: "Build & Project Management",
+    title: "Build and project management",
     description:
       "Maintain quality control, communication, scheduling, and oversight throughout construction.",
   },
   {
     number: "04",
-    title: "Final Walkthrough",
+    title: "Final walkthrough",
     description:
       "Refine finishing details and ensure every element meets the Pristine standard.",
   },
@@ -52,7 +52,7 @@ export default function Process() {
             <div className="h-px w-14 bg-olive/20" />
           </div>
           <h2 className="mt-8 font-serif text-[clamp(1.85rem,3.2vw,2.85rem)] leading-[1.1] tracking-[-0.03em] text-forest">
-            The Pristine Process
+            The Pristine process
           </h2>
           <p className="mt-7 max-w-md text-[1.02rem] font-light leading-[1.75] text-forest/55">
             Clear communication, disciplined execution, and careful project

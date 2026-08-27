@@ -6,18 +6,21 @@ import SectionWrapper from "../ui/SectionWrapper";
 const PRINCIPLES = [
   {
     number: "01",
-    title: "In-House Team",
-    description: "Every tradesperson on your project works for us directly. No subcontractors, no unknown crews, no finger-pointing.",
+    title: "In-house team",
+    description:
+      "Most of your project is built by tradespeople who work for us directly. When specialty trades join for high-end work, we vet and manage them ourselves — no unknown crews, no finger-pointing.",
   },
   {
     number: "02",
-    title: "Single Point of Contact",
-    description: "One project manager from start to finish. You always know who to call and what's happening next.",
+    title: "Single point of contact",
+    description:
+      "One project manager from start to finish. You always know who to call and what's happening next.",
   },
   {
     number: "03",
-    title: "Quality Control",
-    description: "Because we employ our crew, we control the standard. Every phase is inspected before moving forward.",
+    title: "Quality control",
+    description:
+      "Because we manage every trade on site — our own crew and any specialists we bring in — we control the standard. Every phase is inspected before moving forward.",
   },
 ];
 
@@ -41,9 +44,9 @@ export default function About() {
             <div className="h-px w-8 bg-olive/40" />
           </div>
           <h2 className="mt-5 font-serif text-[clamp(1.75rem,3vw,2.75rem)] leading-[1.12] tracking-[-0.02em]">
-            Your Home Shouldn&rsquo;t Feel
+            Your home shouldn&rsquo;t feel
             <br />
-            Like a Construction Zone.
+            like a construction zone.
           </h2>
           <div className="mt-8 space-y-5 text-[1.05rem] leading-[1.8] text-forest/65">
             <p>
@@ -52,9 +55,10 @@ export default function About() {
               risks — by keeping everything under one roof.
             </p>
             <p>
-              Our in-house team handles every phase from demolition through final
-              walkthrough. No subcontracting. No handoffs between strangers. Every
-              person on your job site answers directly to us.
+              Our in-house team handles most of every phase, from demolition through
+              final walkthrough. We bring in specialty trades only for high-end or
+              highly specialized work — and every one of them is vetted and managed
+              directly by us, not handed off to a stranger.
             </p>
             <p>
               That&rsquo;s how we&rsquo;ve grown entirely through referrals for over

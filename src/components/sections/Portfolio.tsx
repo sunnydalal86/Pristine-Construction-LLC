@@ -94,8 +94,8 @@ export default function Portfolio() {
         </h2>
 
         <p className="mx-auto mt-8 max-w-xl px-2 text-[0.98rem] font-normal leading-[1.78] tracking-[-0.01em] text-forest/50">
-          An editorial archive of craftsmanship and execution — selected for
-          scale, restraint, and the kind of finish work that survives daily use.
+          A closer look at real projects — the scope, the process, and the
+          finished work that&rsquo;s built to last.
         </p>
 
         <div className="mx-auto mt-12 h-px w-full max-w-sm bg-gradient-to-r from-transparent via-forest/[0.12] to-transparent" />
